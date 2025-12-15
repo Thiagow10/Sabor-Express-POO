@@ -60,7 +60,7 @@ O projeto tem caráter educacional e foi desenvolvido como parte do processo de 
 4. Execute o programa:
 
    ```bash
-   python nome_do_arquivo.py
+   python app.py
    ```
 
 ---
