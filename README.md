@@ -73,4 +73,4 @@ Este projeto é voltado para **fins educacionais**, sendo indicado para iniciant
 
 ## ✨ Autor
 
-Desenvolvido por **Thiago W.**
+Desenvolvido por **Thiago Machado.**
